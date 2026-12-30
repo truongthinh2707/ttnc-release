@@ -1,3 +1,3 @@
-2.0.21
-https://raw.githubusercontent.com/truongthinh2707/ttnc-release/releases/download/v2.0.21/TruongThinhNC_2.0.21.zip
+2.0.22
+https://github.com/truongthinh2707/ttnc-release/releases/download/v2.0.22/TruongThinh1NC_2.0.22.zip
 Lập trình CAM 4 trục, mô hình chống tâm, mô phỏng NC.
